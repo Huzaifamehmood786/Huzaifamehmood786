@@ -37,5 +37,5 @@
 
 ## 🌐 Connect with Me
 
-- 💼 LinkedIn: https://linkedin.com/in/your-link
+- 💼 LinkedIn: https://github.com/Huzaifamehmood786
 - 🌍 Portfolio: https://your-portfolio.com
