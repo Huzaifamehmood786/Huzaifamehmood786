@@ -5,11 +5,10 @@
 
 ## 🚀 About Me
 
-- 🔭 I’m currently working on **Hospital Management System**
 - 🌱 I’m learning **React, Supabase & Backend Development**
 - 👨‍💻 All of my projects are available on GitHub
 - 💬 Ask me about **React, JavaScript, Firebase**
-- 📫 How to reach me: **your-email@gmail.com**
+- 📫 How to reach me: **mazharellahi442@gmail.com**
 
 ---
 
