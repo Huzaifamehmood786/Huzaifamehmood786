@@ -18,7 +18,6 @@
 ## 🧑‍💻 About Me
 
 - 🌱 Currently learning **React, Supabase & Backend**
-- 🏥 Working on **Hospital Management System**
 - 💬 Ask me about **React, JavaScript, Firebase**
 - 📫 Email: **mazharellahi442@gmail.com**
 - ⚡ Fun fact: I love building real-world projects
