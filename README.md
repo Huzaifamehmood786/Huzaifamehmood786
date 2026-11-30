@@ -10,7 +10,7 @@
 <p align="center">
   <a href="mailto:mazharellahi442@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-00C9FF?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://www.linkedin.com/in/huzaifa-mehmood-61a03b299/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://YOUR-PORTFOLIO-LINK.com"><img src="https://img.shields.io/badge/Portfolio-Visit-203A43?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://papaya-froyo-a2288d.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-203A43?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <img src="https://komarev.com/ghpvc/?username=Huzaifamehmood786&label=Profile%20Views&color=00C9FF&style=flat-square" alt="Profile views" />
   <img src="https://img.shields.io/badge/Status-Open%20to%20Work-2EA44F?style=flat-square" alt="Open to work" />
 </p>
