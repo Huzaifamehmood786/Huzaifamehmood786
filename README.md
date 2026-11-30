@@ -1,6 +1,6 @@
 <!-- 🌊 Animated Wave Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,50:7B2FF7,100:F107A3&height=220&section=header&text=Huzaifa%20Khan&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=MERN%20Stack%20Developer%20%7C%20Pakistan%20🇵🇰&descAlignY=60&descSize=18" alt="Header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,50:7B2FF7,100:F107A3&height=220&section=header&text=Huzaifa%20Mehmood&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=MERN%20Stack%20Developer%20%7C%20Pakistan%20🇵🇰&descAlignY=60&descSize=18" alt="Header" />
 </p>
 
 <!-- ⌨️ Typing Animation -->
