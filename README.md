@@ -1,6 +1,6 @@
 <!-- ═══════════════ HEADER ═══════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:00C9FF&height=230&section=header&text=Huzaifa%20Khan&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full-Stack%20MERN%20Developer&descAlignY=58&descSize=20" alt="Huzaifa Khan" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:00C9FF&height=230&section=header&text=Huzaifa%20Mehmood&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full-Stack%20MERN%20Developer&descAlignY=58&descSize=20" alt="Huzaifa Khan" />
 </p>
 
 <p align="center">
