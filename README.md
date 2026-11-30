@@ -1,6 +1,6 @@
 <!-- ═══════════════ HEADER ═══════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:00C9FF&height=230&section=header&text=Huzaifa%20Mehmood&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full-Stack%20MERN%20Developer&descAlignY=58&descSize=20" alt="Huzaifa Khan" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:00C9FF&height=230&section=header&text=Huzaifa%20Mehmood&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full-Stack%20MERN%20Developer&descAlignY=58&descSize=20" alt="Huzaifa Mehmood" />
 </p>
 
 <p align="center">
@@ -9,7 +9,7 @@
 
 <p align="center">
   <a href="mailto:mazharellahi442@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-00C9FF?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/huzaifa-mehmood-61a03b299/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://YOUR-PORTFOLIO-LINK.com"><img src="https://img.shields.io/badge/Portfolio-Visit-203A43?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <img src="https://komarev.com/ghpvc/?username=Huzaifamehmood786&label=Profile%20Views&color=00C9FF&style=flat-square" alt="Profile views" />
   <img src="https://img.shields.io/badge/Status-Open%20to%20Work-2EA44F?style=flat-square" alt="Open to work" />
