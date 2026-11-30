@@ -18,6 +18,17 @@
 
 ---
 
+## 🐍 Contribution Snake
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Huzaifamehmood786/Huzaifamehmood786/output/github-contribution-grid-snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/Huzaifamehmood786/Huzaifamehmood786/output/github-contribution-grid-snake.svg" alt="Snake animation" />
+  </picture>
+</p>
+
+---
+
 ## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="32" /> About Me
 
 <img align="right" width="320" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=2000&pause=500&color=F107A3&vCenter=true&multiline=true&width=320&height=110&lines=const+huzaifa+%3D+%7B;++role%3A+'MERN+Developer'%2C;++loves%3A+'Building+cool+stuff'%2C;++coffee%3A+true+%E2%98%95+%7D%3B" alt="Code typing" />
@@ -66,17 +77,6 @@
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Huzaifamehmood786&theme=tokyo-night&hide_border=true&radius=12&area=true" alt="Activity graph" />
-</p>
-
----
-
-## 🐍 Contribution Snake
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Huzaifamehmood786/Huzaifamehmood786/output/github-contribution-grid-snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/Huzaifamehmood786/Huzaifamehmood786/output/github-contribution-grid-snake.svg" alt="Snake animation" />
-  </picture>
 </p>
 
 ---
